@@ -5,6 +5,8 @@ title: An invitation to mathematical data
 
 # An invitation to mathematical data
 
+<a href="/download/An-invitation-to-mathematical-data.pdf">Slides.</a>
+
 ## References and links
 
 ### Examples
