@@ -9,6 +9,7 @@ title: Talks
 
 I gave a talk at the [Foundations of AI Seminar](https://foundationsofai.github.io/) at Georgia Tech in Atlanta, on December 8, 2026.
 
+* <a href="/download/An-invitation-to-mathematical-data.pdf">slides</a>,
 * [references](an-invitation-to-mathematical-data.html).
 
 
