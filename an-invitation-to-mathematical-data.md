@@ -58,6 +58,8 @@ title: An invitation to mathematical data
 * Marston Conder, [Trivalent (cubic) symmetric graphs on up to 10000 vertices](https://www.math.auckland.ac.nz/~conder/symmcubic10000list.txt) (2011)
 * Primož Potočnik, Pablo Spiga and Gabriel Verret, [Cubic vertex-transitive graphs on up to 1280 vertices](https://arxiv.org/abs/1201.5317) (2013)
 * Marston Conder and Primož Potočnik, [Census of Rotary Maps by Genus and Number of Edges](https://rotarymaps.graphsym.net)
+* Laurence Vauthier and Dimitri Leemans, [An Atlas of Polytopes for Small Almost Simple Groups](https://math.auckland.ac.nz/~dleemans/polytopes)
+* Michael Hartley, Isabel Hubard and Dimitri Leemans, [An Atlas of Chiral Polytopes for Small Almost Simple Groups](https://www.math.auckland.ac.nz/~dleemans/CHIRAL/)
 
 ### The landscape
 
@@ -101,5 +103,3 @@ title: An invitation to mathematical data
 ### An invitation
 
 * hex-graph-iso [GitHub](https://github.com/leanprover/hex-graph-iso)
-* Laurence Vauthier and Dimitri Leemans, [An Atlas of Polytopes for Small Almost Simple Groups](https://math.auckland.ac.nz/~dleemans/polytopes)
-* Michael Hartley, Isabel Hubard and Dimitri Leemans, [An Atlas of Chiral Polytopes for Small Almost Simple Groups](https://www.math.auckland.ac.nz/~dleemans/CHIRAL/)
