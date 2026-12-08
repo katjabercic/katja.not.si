@@ -5,6 +5,13 @@ title: Talks
 
 # Talks
 
+## An invitation to mathematical data
+
+I gave a talk at the [Foundations of AI Seminar](https://foundationsofai.github.io/) at Georgia Tech in Atlanta, on December 8, 2026.
+
+* [references](an-invitation-to-mathematical-data.html).
+
+
 ## Alignments for data
 
 I gave a talk at [ALIGN2025 at CICM 2025](https://sites.google.com/view/align2025/welcome), 
