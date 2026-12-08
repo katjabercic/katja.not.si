@@ -79,7 +79,6 @@ title: An invitation to mathematical data
 * Tobias Nipkow, Gertrud Bauer and Paula Schultz, [Flyspeck I: Tame Graphs](https://www.proof.cit.tum.de/~nipkow/pubs/Flyspeck/ijcar06.pdf) (2006)
 * Tobias Nipkow, [Verified Efficient Enumeration of Plane Graphs Modulo Isomorphism](https://www.proof.cit.tum.de/~nipkow/pubs/itp11.pdf) (2011)
 * Filip Marić, [Verifying Faradžev-Read Type Isomorph-Free Exhaustive Generation](https://doi.org/10.1007/978-3-030-51054-1_16) (2020)
-* Thibault Gauthier and Chad E. Brown, [A Formal Proof of R(4,5)=25](https://arxiv.org/abs/2404.01761) (2024)
 
 #### Certified SAT
 
